@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LAB7-MDK01.02-NAZAROV", "LAB7-MDK01.02-NAZAROV\LAB7-MDK01.02-NAZAROV.csproj", "{FCFB1238-D23B-436C-9FC3-00FAF15992A6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FCFB1238-D23B-436C-9FC3-00FAF15992A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCFB1238-D23B-436C-9FC3-00FAF15992A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCFB1238-D23B-436C-9FC3-00FAF15992A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCFB1238-D23B-436C-9FC3-00FAF15992A6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
